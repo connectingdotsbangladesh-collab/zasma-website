@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zasma | Household &amp; Industrial Cleaning Solutions (B2C &amp; B2B)</title>
+  <link rel="icon" type="image/svg+xml" href="images/zasma-mark.svg" />
+  <meta name="description" content="Zasma manufactures household and commercial cleaning &amp; hygiene products for homes (B2C) and wholesale/institutional buyers (B2B) in Bangladesh." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span data-i18n="topbar_factory">Direct from Factory: Kalampur, Dhamrai, Dhaka</span>
+        <span class="sep">|</span>
+        <a href="tel:+8801924788574">+88 01924 788574</a>
+        <span class="sep">·</span>
+        <a href="tel:01302636709">01302-636709</a>
+      </div>
+      <div class="topbar-right">
+        <a href="mailto:mahbob.rose@gmail.com">mahbob.rose@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <img src="images/zasma-logo-wide.jpg" alt="Zasma Logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">Zasma</span>
+          <span class="brand-sub" data-i18n="brand_sub">Home &amp; Commercial Hygiene</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#products" data-i18n="nav_products">Products</a>
+        <a href="#b2b-b2c" data-i18n="nav_solutions">B2B &amp; B2C</a>
+        <a href="#wholesale-price-list" data-i18n="nav_wholesale">Wholesale Price List</a>
+        <a href="#about" data-i18n="nav_about">Factory &amp; About</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" aria-label="Switch Language">
+          <span id="langLabel">বাংলা</span>
+        </button>
+        <a href="#wholesale-price-list" class="btn btn-gold btn-sm" data-i18n="nav_cta">Wholesale Quote</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="editorial-kicker">
+          <span class="mono-tag">DHAMRAI, DHAKA · EST. MANUFACTURING</span>
+          <span class="kicker-line"></span>
+        </div>
+        <h1 data-i18n="hero_title">Sparkling Clean Homes &amp; Reliable Bulk Hygiene Supply</h1>
+        <p class="hero-desc" data-i18n="hero_desc">
+          <strong>Zasma</strong> delivers high-efficacy cleaning and hygiene solutions across Bangladesh. Trusted by households for everyday home care and by dealers, hotels, hospitals, and offices for 5L bulk supply at direct factory wholesale prices.
+        </p>
+
+        <!-- Dual Audience Fork -->
+        <div class="audience-fork">
+          <button class="fork-card active" data-mode="all" id="forkAll">
+            <div class="fork-title" data-i18n="fork_all_title">All Products</div>
+            <div class="fork-sub" data-i18n="fork_all_sub">15 SKUs · Retail &amp; 5L Bulk</div>
+          </button>
+          <button class="fork-card" data-mode="b2c" id="forkB2C">
+            <div class="fork-title" data-i18n="fork_b2c_title">For Home (B2C)</div>
+            <div class="fork-sub" data-i18n="fork_b2c_sub">350ml – 1L Packs &amp; Pouches</div>
+          </button>
+          <button class="fork-card" data-mode="b2b" id="forkB2B">
+            <div class="fork-title" data-i18n="fork_b2b_title">For Business (B2B)</div>
+            <div class="fork-sub" data-i18n="fork_b2b_sub">5L Jerrycans &amp; Wholesale</div>
+          </button>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#wholesale-price-list" class="btn btn-primary btn-lg" data-i18n="hero_btn_1">View Wholesale Price List</a>
+          <a href="#products" class="btn btn-outline btn-lg" data-i18n="hero_btn_2">Browse Product Catalog</a>
+        </div>
+      </div>
+
+      <div class="hero-showcase">
+        <div class="showcase-main">
+          <img src="images/web/DSC03660.jpg" alt="Zasma 5 Liter Liquid Dishwash" id="heroMainImg" />
+          <div class="showcase-caption">
+            <span class="pill">B2B Best Seller</span>
+            <strong>Zasma Double Power — 5L Can</strong>
+          </div>
+        </div>
+        <div class="showcase-thumbs">
+          <img src="images/web/DSC03694.jpg" alt="Zasma Quick Wash Detergent Powder" class="thumb-item active" data-title="Detergent Powder — 1 Kg" data-pill="B2C &amp; Retail" />
+          <img src="images/web/DSC03668.jpg" alt="Zasma Floor Cleaner 5L" class="thumb-item" data-title="Floor Cleaner — 5L Can" data-pill="B2B Bulk" />
+          <img src="images/web/DSC03679.jpg" alt="Zasma Toilet Cleaner" class="thumb-item" data-title="Zasma Toilet Cleaner — 750ml / 500ml" data-pill="Home &amp; Institutional" />
+          <img src="images/web/DSC03688.jpg" alt="Zasma Hand Wash Dispenser" class="thumb-item" data-title="Hand Wash with Dispenser — 500ml" data-pill="B2C &amp; Office" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- B2B & B2C Dual Solution Section -->
+  <section class="section section-alt" id="b2b-b2c">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow" data-i18n="sol_eyebrow">01 / DUAL-CHANNEL MODEL</span>
+        <h2 data-i18n="sol_title">Built for Both Everyday Families &amp; Commercial Buyers</h2>
+        <p data-i18n="sol_desc">Following global hygiene brand standards, Zasma tailors pack sizes, pricing, and support for retail households and institutional partners.</p>
+      </div>
+
+      <div class="dual-grid">
+        <div class="dual-card dual-b2c">
+          <div class="dual-tag">B2C · Retail &amp; Household</div>
+          <h3 data-i18n="b2c_title">For Homes &amp; Everyday Care</h3>
+          <p data-i18n="b2c_desc">Convenient, easy-to-use packs designed for Bangladeshi kitchens, bathrooms, floors, and laundry.</p>
+          <ul>
+            <li data-i18n="b2c_li1"><strong>Kitchen &amp; Dish Care:</strong> Dish Wash Powder (500g) &amp; Liquid Dishwash (500ml / 1L)</li>
+            <li data-i18n="b2c_li2"><strong>Laundry Care:</strong> Detergent Powder (500g / 1 Kg) with lemon freshness</li>
+            <li data-i18n="b2c_li3"><strong>Surface &amp; Hygiene:</strong> Toilet Cleaner (500ml / 750ml), Floor &amp; Tiles Cleaner, Glass Cleaner, Hand Wash Dispenser &amp; Air Freshener</li>
+          </ul>
+          <a href="#products" class="btn btn-outline" onclick="setFilterMode('b2c')" data-i18n="b2c_cta">Explore Home Packs</a>
+        </div>
+
+        <div class="dual-card dual-b2b">
+          <div class="dual-tag dual-tag-amber">B2B · Wholesale &amp; Institutional</div>
+          <h3 data-i18n="b2b_title">For Dealers, Hotels, Hospitals &amp; Offices</h3>
+          <p data-i18n="b2b_desc">Cost-effective 5 Liter jerrycans and carton-level wholesale pricing directly from our Dhamrai factory.</p>
+          <ul>
+            <li data-i18n="b2b_li1"><strong>Bulk 5L Jerrycans:</strong> Dish Wash Liquid, Floor Cleaner (650 BDT), and Hand Wash (800 BDT)</li>
+            <li data-i18n="b2b_li2"><strong>Direct Factory Margin:</strong> Transparent Wholesale Price List for distributors, superstores &amp; corporate buyers</li>
+            <li data-i18n="b2b_li3"><strong>Custom Supply &amp; Delivery:</strong> Flexible delivery across Dhaka &amp; nationwide based on order quantity</li>
+          </ul>
+          <a href="#wholesale-price-list" class="btn btn-primary" data-i18n="b2b_cta">See Wholesale Price List</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Catalog Section -->
+  <section class="section" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow" data-i18n="prod_eyebrow">02 / PRODUCT PORTFOLIO</span>
+        <h2 data-i18n="prod_title">Zasma Products &amp; Studio Catalog</h2>
+        <p data-i18n="prod_desc">Actual product photography from our production line. Click any product to inspect front/back packaging and wholesale rates.</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-tabs" id="categoryFilters">
+          <button class="filter-btn active" data-cat="all" data-i18n="cat_all">All Products</button>
+          <button class="filter-btn" data-cat="laundry" data-i18n="cat_laundry">Laundry &amp; Dishwash</button>
+          <button class="filter-btn" data-cat="floor" data-i18n="cat_floor">Floor &amp; Tiles</button>
+          <button class="filter-btn" data-cat="bath" data-i18n="cat_bath">Toilet &amp; Glass</button>
+          <button class="filter-btn" data-cat="hygiene" data-i18n="cat_hygiene">Hand Wash &amp; Freshener</button>
+          <button class="filter-btn" data-cat="bulk" data-i18n="cat_bulk">5L Bulk Cans (B2B)</button>
+        </div>
+        <div class="search-box">
+          <input type="text" id="productSearch" placeholder="Search Zasma product (e.g. Dish Wash, 5L)..." />
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <!-- Populated by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Wholesale Price List Section -->
+  <section class="section section-dark" id="wholesale-price-list">
+    <div class="container">
+      <div class="section-header light">
+        <span class="eyebrow eyebrow-amber" data-i18n="wpl_eyebrow">03 / OFFICIAL QUOTATION</span>
+        <h2 data-i18n="wpl_title">Wholesale Price List</h2>
+        <p data-i18n="wpl_desc">Official wholesale offering prices (BDT) from Zasma. Select quantities below to build a quick wholesale inquiry for WhatsApp or Email.</p>
+      </div>
+
+      <div class="wpl-layout">
+        <div class="wpl-table-wrap">
+          <table class="wpl-table" id="wholesaleTable">
+            <thead>
+              <tr>
+                <th>SL</th>
+                <th data-i18n="th_product">Product Name</th>
+                <th data-i18n="th_size">Size / Quantity</th>
+                <th data-i18n="th_price">Wholesale Offering Price (BDT)</th>
+                <th data-i18n="th_qty">Order Qty</th>
+              </tr>
+            </thead>
+            <tbody id="wholesaleTbody">
+              <!-- Populated by app.js with all 15 exact rows -->
+            </tbody>
+          </table>
+
+          <div class="wpl-notes">
+            <h4 data-i18n="wpl_notes_title">Wholesale Price List Notes:</h4>
+            <ul>
+              <li data-i18n="wpl_note_1">Prices are wholesale offering prices.</li>
+              <li data-i18n="wpl_note_2">Delivery charge may apply depending on location &amp; quantity.</li>
+              <li data-i18n="wpl_note_3">Prices may change based on market conditions.</li>
+            </ul>
+          </div>
+        </div>
+
+        <aside class="quote-summary" id="quoteSummary">
+          <div class="quote-header">
+            <h3 data-i18n="quote_title">Wholesale Order Builder</h3>
+            <span class="badge badge-amber">B2B / Dealer</span>
+          </div>
+          <p class="quote-sub" data-i18n="quote_sub">Add quantities from the Wholesale Price List to estimate your order total and send directly to us.</p>
+
+          <div class="quote-items" id="quoteItems">
+            <div class="quote-empty" data-i18n="quote_empty">No items selected yet. Use the + / - buttons in the Wholesale Price List.</div>
+          </div>
+
+          <div class="quote-total-row">
+            <span data-i18n="quote_est">Estimated Subtotal</span>
+            <strong id="quoteTotal">0 BDT</strong>
+          </div>
+          <p class="quote-disclaimer" data-i18n="quote_disclaimer">* Final delivery charge depends on location &amp; quantity.</p>
+
+          <div class="quote-actions">
+            <button class="btn btn-gold btn-full" id="sendWhatsappBtn" data-i18n="btn_whatsapp">Send Wholesale Order via WhatsApp</button>
+            <button class="btn btn-outline-light btn-full" id="copyQuoteBtn" data-i18n="btn_copy">Copy Quotation Summary</button>
+            <button class="btn btn-text-light btn-full" id="clearQuoteBtn" data-i18n="btn_clear">Clear Selection</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Factory Section -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about-content">
+        <span class="eyebrow" data-i18n="about_eyebrow">04 / COMPANY &amp; MANUFACTURING</span>
+        <h2 data-i18n="about_title">About Zasma</h2>
+        <p data-i18n="about_desc">
+          Led by Proprietor <strong>Md. Mahbobur Rahman</strong>, <strong>Zasma</strong> produces reliable, high-efficacy household and commercial cleaning products from our dedicated factory in Dhamrai, Dhaka. Whether you are stocking a retail store, managing a facility, or buying for your family, Zasma delivers consistent quality at competitive prices.
+        </p>
+
+        <div class="info-cards">
+          <div class="info-card">
+            <strong data-i18n="info_office_title">Head Office</strong>
+            <p>House-207, Road-12, Block-E, Lalmatia Moor, Mirpur-11, Dhaka-1216.</p>
+          </div>
+          <div class="info-card">
+            <strong data-i18n="info_factory_title">Factory</strong>
+            <p>Kalampur, Kalampur-1351, Dhamrai, Dhaka.</p>
+          </div>
+          <div class="info-card">
+            <strong data-i18n="info_prop_title">Proprietor</strong>
+            <p>Md. Mahbobur Rahman</p>
+          </div>
+          <div class="info-card">
+            <strong data-i18n="info_direct_title">Direct Contact</strong>
+            <p>Mobile: +88 01924 788574, 01302-636709<br />Email: mahbob.rose@gmail.com</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-visual">
+        <img src="images/zasma-logo.jpg" alt="Zasma Brand Identity" class="about-img-main" />
+        <div class="about-callout">
+          <strong>B2B Dealerships Open</strong>
+          <span data-i18n="about_callout">Looking for regional distributors &amp; institutional partners across Bangladesh.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section section-alt" id="contact">
+    <div class="container contact-grid">
+      <div>
+        <span class="eyebrow" data-i18n="contact_eyebrow">05 / GET IN TOUCH</span>
+        <h2 data-i18n="contact_title">Request a B2B Dealership or Place an Order</h2>
+        <p data-i18n="contact_desc">Reach out directly to Zasma by phone, WhatsApp, or email for bulk orders, retail inquiries, or sample requests.</p>
+        <div class="contact-list">
+          <a href="tel:+8801924788574" class="contact-item">
+            <span class="c-label">Phone / WhatsApp</span>
+            <strong>+88 01924 788574</strong>
+          </a>
+          <a href="tel:01302636709" class="contact-item">
+            <span class="c-label">Alternate Mobile</span>
+            <strong>01302-636709</strong>
+          </a>
+          <a href="mailto:mahbob.rose@gmail.com" class="contact-item">
+            <span class="c-label">Email</span>
+            <strong>mahbob.rose@gmail.com</strong>
+          </a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <label>
+            <span data-i18n="form_name">Your Name / Business Name</span>
+            <input type="text" id="cName" required placeholder="e.g. Rahman Traders" />
+          </label>
+          <label>
+            <span data-i18n="form_phone">Phone / WhatsApp Number</span>
+            <input type="tel" id="cPhone" required placeholder="01XXX-XXXXXX" />
+          </label>
+        </div>
+        <label>
+          <span data-i18n="form_type">Customer Type</span>
+          <select id="cType">
+            <option value="B2B Wholesale / Dealer">B2B — Wholesale / Dealer</option>
+            <option value="B2B Institutional (Hotel/Hospital/Office)">B2B — Institutional (Hotel / Hospital / Office)</option>
+            <option value="B2C Retail / Home">B2C — Home / Retail</option>
+          </select>
+        </label>
+        <label>
+          <span data-i18n="form_msg">Order Details / Message</span>
+          <textarea id="cMsg" rows="4" required placeholder="Mention products, sizes (e.g. 5L Can), and delivery location..."></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary btn-full" data-i18n="form_submit">Send Inquiry via WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="images/zasma-logo-wide.jpg" alt="Zasma Logo" class="footer-logo" />
+        <div>
+          <strong>Zasma</strong>
+          <p>House-207, Road-12, Block-E, Lalmatia Moor, Mirpur-11, Dhaka-1216 | Factory: Kalampur-1351, Dhamrai, Dhaka</p>
+        </div>
+      </div>
+      <div class="footer-right">
+        <span>© 2026 Zasma. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal-backdrop" id="productModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div class="modal-grid">
+        <div class="modal-gallery">
+          <img src="" alt="" id="modalMainImg" />
+          <div class="modal-thumbs" id="modalThumbs"></div>
+        </div>
+        <div class="modal-body">
+          <span class="badge badge-teal" id="modalBadge"></span>
+          <h3 id="modalTitle"></h3>
+          <p class="modal-brand" id="modalBrand"></p>
+          <p class="modal-desc" id="modalDesc"></p>
+          <div class="modal-specs" id="modalSpecs"></div>
+          <div class="modal-actions">
+            <a href="#wholesale-price-list" class="btn btn-primary" id="modalQuoteBtn">View in Wholesale Price List</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

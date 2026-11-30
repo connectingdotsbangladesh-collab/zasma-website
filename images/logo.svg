@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 170" fill="none">
+  <defs>
+    <linearGradient id="uBlue" x1="16" y1="22" x2="72" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+    <linearGradient id="uAmber" x1="20" y1="95" x2="115" y2="145" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="55%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="fBlue" x1="120" y1="62" x2="222" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- U Left Blue Wing -->
+  <path d="M18 24 L38 42 L38 88 C38 112 52 126 70 130 C44 128 18 110 18 82 Z" fill="url(#uBlue)"/>
+  <!-- U Sweeping Amber/Orange Curve -->
+  <path d="M18 82 C18 124 46 146 76 146 C106 146 122 124 122 86 L122 58 L100 40 L100 88 C100 112 88 124 72 124 C50 124 38 108 38 82 Z" fill="url(#uAmber)"/>
+  <!-- U Top-Right Blue Accent Triangle -->
+  <path d="M100 32 L122 12 L122 50 Z" fill="#0284C7"/>
+
+  <!-- "NI" Text -->
+  <text x="132" y="47" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="34" letter-spacing="1" fill="#EA580C">NI</text>
+
+  <!-- Stylized F Top Bar -->
+  <path d="M132 62 H214 C224 62 232 70 232 77 C232 84 224 90 214 90 H148 C136 90 132 82 132 72 Z" fill="url(#fBlue)"/>
+  <!-- Stylized F Middle Bar -->
+  <path d="M132 96 H184 C194 96 202 104 202 111 C202 118 194 124 184 124 H148 C136 124 132 116 132 106 Z" fill="url(#fBlue)"/>
+  <!-- Stylized F Bottom Dot -->
+  <circle cx="147" cy="144" r="14" fill="#0369A1"/>
+
+  <!-- "AMILY" Text -->
+  <text x="166" y="153" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="27" letter-spacing="0.5" fill="#0369A1">AMILY</text>
+</svg>

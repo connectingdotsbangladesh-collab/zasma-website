@@ -1,0 +1,2 @@
+# Skip raw multi-megabyte camera originals; keep web-optimized images/web/
+images/DSC*.jpg
