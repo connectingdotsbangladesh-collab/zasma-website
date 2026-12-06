@@ -165,12 +165,87 @@ const PRODUCTS = [
   }
 ];
 
+// Upcoming New Zasma Branded Lineup (Coming Soon)
+const UPCOMING_PRODUCTS = [
+  {
+    id: "up-zasma-dishwash-5l",
+    brand: "Zasma · Power Clean",
+    name: "Liquid Dishwash (5L Can)",
+    channelLabel: "B2B Bulk Can",
+    sizes: "5 L · Fresh Citrus",
+    price: "Coming Soon",
+    desc: "Upcoming Zasma Power Clean 5L Liquid Dishwash in our new unified branding—cuts grease fast for sparkling clean dishes in commercial kitchens and bulk supply.",
+    images: ["images/upcoming/zasma-dishwash-5l.jpg"]
+  },
+  {
+    id: "up-zasma-dishwash-500",
+    brand: "Zasma · Power Clean",
+    name: "Liquid Dishwash (500 ml)",
+    channelLabel: "B2C Home Pack",
+    sizes: "500 ml · Fresh Citrus",
+    price: "Coming Soon",
+    desc: "New-look Zasma Power Clean 500 ml Liquid Dishwash bottle with Fresh Citrus formula—cuts grease fast and keeps household dishes sparkling clean.",
+    images: ["images/upcoming/zasma-dishwash-500ml.jpg"]
+  },
+  {
+    id: "up-zasma-glass-500",
+    brand: "Zasma · Streak-Free Shine",
+    name: "Glass Cleaner",
+    channelLabel: "B2C & B2B",
+    sizes: "500 ml · Ocean Fresh",
+    price: "Coming Soon",
+    desc: "Upcoming Zasma Glass Cleaner trigger spray—removes dirt and smudges for a crystal-clear, streak-free finish with Ocean Fresh scent.",
+    images: ["images/upcoming/zasma-glass-cleaner-500ml.jpg"]
+  },
+  {
+    id: "up-zasma-floor-500",
+    brand: "Zasma · Premium Care",
+    name: "Floor & Tiles Cleaner",
+    channelLabel: "B2C & B2B",
+    sizes: "500 ml · Lavender Fresh",
+    price: "Coming Soon",
+    desc: "Upcoming Zasma Floor & Tiles Cleaner in Lavender Fresh—cleans and disinfects floors and tiles with long-lasting freshness.",
+    images: ["images/upcoming/zasma-floor-tiles-500ml.jpg"]
+  },
+  {
+    id: "up-zasma-handwash-500",
+    brand: "Zasma · 99.9% Hygiene",
+    name: "Hand Wash",
+    channelLabel: "B2C & Office",
+    sizes: "500 ml · Aloe Fresh",
+    price: "Coming Soon",
+    desc: "Upcoming Zasma Aloe Fresh Hand Wash pump bottle—99.9% hygiene protection that keeps hands clean and gentle on skin.",
+    images: ["images/upcoming/zasma-hand-wash-500ml.jpg"]
+  },
+  {
+    id: "up-zasma-toilet-500",
+    brand: "Zasma · 10X Power Clean",
+    name: "Toilet Cleaner",
+    channelLabel: "B2C & B2B",
+    sizes: "500 ml · Deep Clean",
+    price: "Coming Soon",
+    desc: "Upcoming Zasma 10X Power Clean Toilet Cleaner—angled-neck bottle that removes tough stains and kills 99.9% germs.",
+    images: ["images/upcoming/zasma-toilet-cleaner-500ml.jpg"]
+  },
+  {
+    id: "up-zasma-quickwash-500g",
+    brand: "Zasma · Quick Wash",
+    name: "Detergent Powder",
+    channelLabel: "B2C & Retail",
+    sizes: "500 g · Fresh Floral",
+    price: "Coming Soon",
+    desc: "Upcoming Zasma Quick Wash Detergent Powder (Power Clean) in Fresh Floral—removes tough stains and keeps clothes bright.",
+    images: ["images/upcoming/zasma-quick-wash-500g.jpg"]
+  }
+];
+
 // Bilingual dictionary (EN / BN)
 const I18N = {
   en: {
     topbar_factory: "Direct from Factory: Kalampur, Dhamrai, Dhaka",
     brand_sub: "Home & Commercial Hygiene",
     nav_products: "Products",
+    nav_upcoming: "Coming Soon",
     nav_solutions: "B2B & B2C",
     nav_wholesale: "Wholesale Price List",
     nav_about: "Factory & About",
@@ -203,6 +278,9 @@ const I18N = {
     prod_eyebrow: "PRODUCT PORTFOLIO",
     prod_title: "Recent Products & Studio Catalog",
     prod_desc: "Actual product photography from our production line. Click any product to inspect front/back packaging and wholesale rates.",
+    up_eyebrow: "NEW BRANDING · COMING SOON",
+    up_title: "Next-Generation Zasma Lineup",
+    up_desc: "Introducing our upcoming unified Zasma packaging & product designs—launching soon for both retail shelves (B2C) and wholesale distribution (B2B).",
     wpl_eyebrow: "OFFICIAL QUOTATION",
     wpl_title: "Wholesale Price List",
     wpl_desc: "Official wholesale offering prices (BDT) from Uni-Family & Company. Select quantities below to build a quick wholesale inquiry for WhatsApp or Email.",
@@ -231,6 +309,7 @@ const I18N = {
     topbar_factory: "সরাসরি ফ্যাক্টরি থেকে: কালামপুর, ধামরাই, ঢাকা",
     brand_sub: "হোম ও কমার্শিয়াল হাইজিন",
     nav_products: "প্রোডাক্টসমূহ",
+    nav_upcoming: "কামিং সুন",
     nav_solutions: "বিটুবি ও বিটুসি",
     nav_wholesale: "হোলসেল প্রাইস লিস্ট",
     nav_about: "ফ্যাক্টরি ও পরিচিতি",
@@ -263,6 +342,9 @@ const I18N = {
     prod_eyebrow: "প্রোডাক্ট পোর্টফোলিও",
     prod_title: "রিসেন্ট প্রোডাক্ট ও স্টুডিও ক্যাটালগ",
     prod_desc: "আমাদের প্রোডাকশন লাইনের আসল ছবি। প্যাকিং ও বিস্তারিত দেখতে যেকোনো প্রোডাক্টে ক্লিক করুন।",
+    up_eyebrow: "নতুন ব্র্যান্ডিং · কামিং সুন",
+    up_title: "Zasma-এর নতুন ডিজাইন ও আপকামিং প্রোডাক্ট",
+    up_desc: "খুব শীঘ্রই এই নতুন Zasma ব্র্যান্ডিং ও প্যাকেজিংয়ে আমাদের প্রোডাক্টগুলো বাজারে আসছে (B2C ও B2B)।",
     wpl_eyebrow: "অফিশিয়াল কোটেশন",
     wpl_title: "হোলসেল প্রাইস লিস্ট (Wholesale Price List)",
     wpl_desc: "ইউনি-ফ্যামিলি এন্ড কোম্পানির অফিশিয়াল হোলসেল প্রাইস লিস্ট (BDT)। নিচে পরিমাণ সিলেক্ট করে সরাসরি WhatsApp-এ অর্ডার পাঠাতে পারেন।",
@@ -349,6 +431,36 @@ function renderProducts() {
   });
 }
 
+// Render Upcoming Coming Soon Cards
+function renderUpcomingProducts() {
+  const upcomingGrid = document.getElementById("upcomingGrid");
+  if (!upcomingGrid) return;
+  upcomingGrid.innerHTML = UPCOMING_PRODUCTS.map(
+    (p) => `
+    <article class="product-card upcoming-card" data-upcoming-id="${p.id}">
+      <div class="product-img-wrap">
+        <img src="${p.images[0]}" alt="${p.brand} ${p.name}" loading="lazy" />
+        <span class="product-channel">${p.channelLabel}</span>
+        <span class="coming-soon-badge">Coming Soon</span>
+      </div>
+      <div class="product-body">
+        <div class="product-brand">${p.brand}</div>
+        <h3 class="product-title">${p.name}</h3>
+        <div class="product-sizes">${p.sizes}</div>
+        <div class="product-footer">
+          <span class="product-price">Coming Soon</span>
+          <span class="product-more">Preview →</span>
+        </div>
+      </div>
+    </article>
+  `
+  ).join("");
+
+  document.querySelectorAll(".upcoming-card").forEach((card) => {
+    card.addEventListener("click", () => openProductModal(card.dataset.upcomingId));
+  });
+}
+
 // Render Wholesale Price List Table
 function renderWholesaleTable() {
   wholesaleTbody.innerHTML = WHOLESALE_PRICE_LIST.map((row) => {
@@ -425,7 +537,7 @@ function buildQuoteText() {
 // Product Modal
 const modal = document.getElementById("productModal");
 function openProductModal(id) {
-  const p = PRODUCTS.find((item) => item.id === id);
+  const p = PRODUCTS.find((item) => item.id === id) || UPCOMING_PRODUCTS.find((item) => item.id === id);
   if (!p) return;
 
   document.getElementById("modalBadge").textContent = p.channelLabel;
@@ -571,5 +683,6 @@ document.getElementById("menuBtn").addEventListener("click", () => {
 
 // Init
 renderProducts();
+renderUpcomingProducts();
 renderWholesaleTable();
 renderQuoteSummary();
